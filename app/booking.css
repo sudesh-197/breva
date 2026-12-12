@@ -1,0 +1,12 @@
+.cafe .booking-entry {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: #f6ede4;
+  color: #14100d;
+  font: inherit;
+}

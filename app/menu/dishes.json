@@ -1,0 +1,155 @@
+[
+  {
+    "name": "Coffee",
+    "description": "Roasted here every Monday. Oat, almond and lactose-free milk at no extra cost.",
+    "items": [
+      {
+        "name": "Espresso",
+        "price": "₹324",
+        "description": "This week: Ethiopia Guji, washed",
+        "tags": []
+      },
+      {
+        "name": "Flat white",
+        "price": "₹440",
+        "description": "Double ristretto, silky milk",
+        "tags": []
+      },
+      {
+        "name": "Filter of the week",
+        "price": "₹417",
+        "description": "Brewed by the cup on V60",
+        "tags": []
+      },
+      {
+        "name": "Turkish coffee",
+        "price": "₹370",
+        "description": "Brewed slowly on hot sand",
+        "tags": []
+      },
+      {
+        "name": "Cold brew tonic",
+        "price": "₹509",
+        "description": "18-hour cold brew, orange peel",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "name": "Breakfast",
+    "description": "Served until 1:00 PM on weekdays and 4:00 PM at the weekend.",
+    "items": [
+      {
+        "name": "Eggs Florentine",
+        "price": "₹1,296",
+        "description": "Poached eggs, spinach, hollandaise, sourdough",
+        "tags": []
+      },
+      {
+        "name": "Menemen",
+        "price": "₹1,111",
+        "description": "Tomatoes, green peppers, village eggs, warm simit",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Granola bowl",
+        "price": "₹926",
+        "description": "Yoghurt, seasonal fruit, pine honey",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Weekend brunch board",
+        "price": "₹3,518",
+        "description": "Cheeses, olives, kaymak and honey, eggs your way. For two.",
+        "tags": [
+          "V"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lunch",
+    "description": "From 12:00 PM. The soup and salad change with the market.",
+    "items": [
+      {
+        "name": "Sourdough & broad beans",
+        "price": "₹1,111",
+        "description": "Our own loaf, smashed beans, mint, olive oil",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Tomato & anchovy toast",
+        "price": "₹1,203",
+        "description": "Labneh, roasted tomatoes, Aegean anchovies",
+        "tags": []
+      },
+      {
+        "name": "Roast squash salad",
+        "price": "₹1,203",
+        "description": "Freekeh, pomegranate, toasted seeds",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Red lentil soup",
+        "price": "₹741",
+        "description": "With lemon, chilli butter and bread",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Chicken & tahini flatbread",
+        "price": "₹1,389",
+        "description": "Charred onions, sumac, herbs",
+        "tags": []
+      }
+    ]
+  },
+  {
+    "name": "Bakery",
+    "description": "Baked downstairs from 5:00 AM. When it’s gone, it’s gone.",
+    "items": [
+      {
+        "name": "Butter croissant",
+        "price": "₹417",
+        "description": "Three-day laminated dough",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Cardamom bun",
+        "price": "₹463",
+        "description": "Our best seller since day one",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Sourdough loaf",
+        "price": "₹833",
+        "description": "Out of the oven at 6:00 AM",
+        "tags": [
+          "V"
+        ]
+      },
+      {
+        "name": "Basque cheesecake",
+        "price": "₹787",
+        "description": "Burnt top, soft middle",
+        "tags": [
+          "V",
+          "GF"
+        ]
+      }
+    ]
+  }
+]

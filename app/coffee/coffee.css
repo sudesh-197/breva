@@ -1,0 +1,108 @@
+﻿.coffee-page { padding: 156px 12px 0; }
+.coffee-page > section { border: 1px solid #302620; }
+.coffee-page h1, .coffee-page h2, .coffee-page h3 { font-family: Gambetta, Georgia, serif; font-weight: 600; }
+.coffee-page h1, .coffee-feature h2 { font-size: clamp(42px, 4.45cqw, 72px); line-height: 1; letter-spacing: -.025em; }
+.coffee-page h1 > span:not(.split), .coffee-section-heading h2 > span:not(.split) { color: #f6ede466; }
+.coffee-page p { color: #f6ede499; line-height: 1.55; }
+.coffee-page .coffee-kicker { color: #f6ede499; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; margin: 0 0 16px; }
+.coffee-intro { min-height: 560px; padding: 64px 48px 84px; display: flex; flex-direction: column; justify-content: flex-end; }
+.coffee-intro > p:last-child, .coffee-section-heading > p:last-child { max-width: 480px; margin: 20px 0 0; font-size: 18px; }
+.coffee-feature { display: grid; grid-template-columns: 1fr 1fr; min-height: 560px; }
+.coffee-page picture { display: block; width: 100%; }
+.coffee-page img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.coffee-feature > div { padding: 48px 56px; align-self: center; }
+.coffee-feature .coffee-kicker, .coffee-process h3 small { color: #d18262; }
+.coffee-feature h3 { margin-top: 24px; font-size: 30px; }
+.coffee-feature dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 28px 0 0; }
+.coffee-feature dt { color: #f6ede499; text-transform: uppercase; letter-spacing: .12em; font-size: 11px; }
+.coffee-feature dd { margin: 4px 0 0; }
+.coffee-section-heading { padding: 112px 48px 56px; }
+.coffee-section-heading h2 { font-size: clamp(40px, 3.34cqw, 56px); line-height: 1.08; }
+.coffee-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.coffee-grid article { border: 1px solid #302620; padding: 28px; }
+.coffee-grid picture { aspect-ratio: 1.65; margin-bottom: 16px; }
+.coffee-grid img { border-radius: 14px; }
+.coffee-product-title { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.coffee-grid h3 { font-size: 24px; }
+.coffee-grid p { margin: 8px 0; }
+.coffee-grid small, .coffee-product-title span { color: #f6ede499; font-size: 13px; }
+@media (max-width: 767px) {
+  .coffee-page { padding: 144px 0 0; }
+  .coffee-intro { min-height: 430px; padding: 52px 20px; justify-content: flex-start; }
+  .coffee-page h1 br { display: none; }
+  .coffee-page h1 > span:not(.split) { display: block; }
+  .coffee-feature, .coffee-grid { grid-template-columns: 1fr; }
+  .coffee-feature picture { aspect-ratio: 1; }
+  .coffee-feature > div { padding: 44px 24px; }
+  .coffee-section-heading { padding: 72px 20px 40px; }
+  .coffee-grid article { padding: 24px 20px; }
+}
+
+/* Coffee page typography follows the desktop and mobile Figma text styles. */
+.coffee-page h1,
+.coffee-page h2 {
+  font-family: Gambetta, Georgia, serif;
+  font-weight: 600;
+  font-size: 48px;
+  line-height: 1.08;
+  letter-spacing: -1.2px;
+}
+.coffee-page h3 {
+  font-family: Gambetta, Georgia, serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.3;
+  letter-spacing: -.36px;
+}
+.coffee-page p,
+.coffee-page dd {
+  font-family: 'Inter Variable', Arial, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+.coffee-page .coffee-intro > p:last-child,
+.coffee-page .coffee-section-heading > p:last-child {
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: -.18px;
+}
+.coffee-page .coffee-kicker {
+  font-family: 'Inter Variable', Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 1.44px;
+}
+.coffee-page .coffee-grid small,
+.coffee-page .coffee-product-title span,
+.coffee-page .coffee-feature dt {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.coffee-page .coffee-feature h3 { font-size: 24px; }
+.coffee-page .coffee-section-heading { padding-top: 112px; }
+@media (max-width: 767px) {
+  .coffee-page h1,
+  .coffee-page h2 { font-size: 40px; line-height: 1.08; letter-spacing: -1px; }
+  .coffee-page h3 { font-size: 22px; line-height: 1.3; letter-spacing: -.33px; }
+  .coffee-page .coffee-intro > p:last-child,
+  .coffee-page .coffee-section-heading > p:last-child { font-size: 17px; line-height: 1.6; letter-spacing: -.17px; }
+  .coffee-page .coffee-section-heading { padding-top: 72px; }
+}
+.coffee-intro h1, .coffee-page .coffee-feature h2 {
+  font-size: 64px;
+  line-height: 1.04;
+  letter-spacing: -.03em;
+}
+.coffee-page .coffee-feature h3 {
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -.02em;
+}
+.coffee-product-title span { font-size: 14px; line-height: 1.4; letter-spacing: -.005em; }
+@media (max-width: 767px) {
+  .coffee-page .coffee-intro h1, .coffee-page .coffee-feature h2 { font-size: 52px; }
+  .coffee-page .coffee-feature h3 { font-size: 28px; }
+}

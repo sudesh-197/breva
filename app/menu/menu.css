@@ -1,0 +1,49 @@
+.menu-page { --line: rgb(246 237 228 / 9%); --muted: #afa399; }
+.menu-frame { margin-inline: 12px; border-inline: 1px solid var(--line); }
+.menu-frame p, .menu-frame h1, .menu-frame h2 { margin: 0; }
+.menu-frame p { font-weight: 400; }
+.menu-intro { padding: 200px 47px 88px; }
+.menu-frame .menu-label { color: var(--muted); font-size: 12px; font-weight: 500; line-height: 1.4; letter-spacing: 1.2px; text-transform: uppercase; }
+.menu-intro h1, .photo-caption h2 { font: 600 64px/1.04 Gambetta,Georgia,serif; letter-spacing: -.025em; }
+.menu-intro h1 { margin: 18px 0; }
+.menu-intro h1 > span:not(.split) { color: #746b64; }
+.menu-intro > p:last-child { max-width: 540px; color: var(--muted); font-size: 18px; line-height: 1.6; }
+.menu-filters, .dietary-note { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid var(--line); }
+.menu-filters { padding: 27px 47px; }
+.menu-filters p + p { margin-top: 4px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.menu-options { display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-options button, .dietary-note a { display: inline-flex; align-items: center; justify-content: center; width: auto; height: auto; padding: 10px 18px; font: 500 14px/1.4 'Inter Variable',sans-serif; cursor: pointer; border-radius: 999px; }
+.menu-options button { border: 1px solid #51463f; color: #f6ede4; background: transparent; }
+.menu-options button[aria-pressed=true], .dietary-note a { color: #14100d; background: #f6ede4; }
+.menu-category { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); min-height: 520px; }
+.menu-photo { position: relative; }
+.menu-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.photo-caption { position: absolute; left: 40px; right: 40px; bottom: 36px; }
+.photo-caption .menu-label { color: #f6ede4bd; }
+.photo-caption h2 { margin: 8px 0; }
+.photo-caption p { max-width: 380px; font-size: 15px; line-height: 1.55; }
+.menu-list { margin: 0; padding: 40px 48px; list-style: none; }
+.menu-list li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+.dish-title { display: flex; align-items: baseline; gap: 12px; font-size: 16px; line-height: 1.4; }
+.dish-title small { color: #dc8c5c; font-size: 11px; white-space: nowrap; }
+.dish-title i { flex: 1; align-self: center; border-bottom: 1px dotted #65564b; }
+.dish-title span:last-child { font-size: 15px; }
+.menu-list p { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.dietary-note { padding: 56px 47px; }
+.dietary-note h2 { font: 500 20px/1.35 'Inter Variable',sans-serif; }
+.dietary-note p { margin-top: 8px; max-width: 640px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.dietary-note a { gap: 10px; flex-shrink: 0; padding: 12px 20px; }
+@media(max-width:767px) {
+  .menu-frame { margin: 0; border: 0; }
+  .menu-intro { padding: 140px 20px 56px; }
+  .menu-intro h1, .photo-caption h2 { font-size: 52px; }
+  .menu-intro > p:last-child { font-size: 17px; }
+  .menu-filters, .dietary-note { flex-direction: column; align-items: flex-start; }
+  .menu-filters { padding: 24px 20px; }
+  .menu-category { display: block; min-height: 0; }
+  .menu-photo img { position: static; display: block; height: auto; }
+  .photo-caption { inset-inline: 20px; bottom: 28px; }
+  .menu-list { padding: 16px 20px 28px; }
+  .dietary-note { padding: 56px 48px; gap: 28px; }
+  .dietary-note h2 { font-size: 19px; }
+}

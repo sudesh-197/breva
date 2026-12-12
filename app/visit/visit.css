@@ -1,0 +1,28 @@
+.visit-page { --line: rgb(246 237 228 / 9%); }
+.visit-page .visit-intro, .visit-page .visit-faq { width: calc(100% - 24px); margin-inline: auto; border-inline: 1px solid var(--line); padding-inline: 3.33vw; }
+.visit-intro { padding-top: 13.89vw; padding-bottom: 5.83vw; }
+.visit-page .eyebrow { margin: 0 0 16px; font-size: 12px; font-weight: 500; line-height: 1.4; text-transform: uppercase; letter-spacing: 1.2px; color: #aba198; }
+.visit-page h1, .visit-page h2 { font-family: Gambetta, Georgia, serif; font-weight: 600; letter-spacing: -.025em; }
+.visit-page h1 { font-size: clamp(52px, 4.45vw, 78px); line-height: 1.04; }
+.visit-page h2 { font-size: clamp(40px, 3.34vw, 60px); line-height: 1.08; }
+.visit-page em { color: #746b64; font-style: normal; }
+.visit-page .intro-copy { max-width: 540px; margin: 18px 0 0; font-size: 18px; font-weight: 400; line-height: 1.6; color: #a99f96; }
+.visit-faq { padding-block: 7.78vw 6.67vw; }
+.visit-page .questions { pointer-events: auto; margin-top: 56px; }
+.questions details { border-top: 1px solid var(--line); }
+.questions summary { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; gap: 20px; font-size: 20px; font-weight: 500; cursor: pointer; list-style: none; }
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary span { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--line); border-radius: 50%; font-size: 16px; }
+.questions summary span::before { content: '+'; }
+.questions details[open] summary span { background: #f6ede4; color: #14100d; }
+.questions details[open] summary span::before { content: '×'; }
+.questions p { max-width: 650px; margin: 0; padding-bottom: 28px; color: #aca198; font: 400 16px/1.6 'Inter Variable', sans-serif; }
+.questions p a { text-decoration: underline; }
+@media (max-width: 767px) {
+  .visit-page .visit-intro,.visit-page .visit-faq { width: 100%; padding-inline: 20px; border-inline: 0; }
+  .visit-intro { padding-block: 140px 56px; }
+  .visit-page .intro-copy { font-size: 17px; }
+  .visit-faq { padding-block: 72px; }
+  .visit-page .questions { margin-top: 80px; }
+  .questions summary { font-size: 19px; }
+}
